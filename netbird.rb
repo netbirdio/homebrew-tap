@@ -5,21 +5,21 @@
 class Netbird < Formula
   desc "Netbird project."
   homepage "https://netbird.io/"
-  version "0.84.0"
+  version "0.84.1"
   license "BSD3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/netbirdio/netbird/releases/download/v0.84.0/netbird_0.84.0_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "514e0b6f02c0d618ac73a87545a476d0436acf1ec3f426a42875124e6ff92064"
+      url "https://github.com/netbirdio/netbird/releases/download/v0.84.1/netbird_0.84.1_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "3f1bfd277ada033f5597d7e21e4f07775310846921f487a101a584d71f1fa373"
 
       define_method(:install) do
         bin.install "netbird"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/netbirdio/netbird/releases/download/v0.84.0/netbird_0.84.0_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "35474a4cb7ff2295c6f6eee3494747c017f61f711b9db2c5c5d45fc649d63a05"
+      url "https://github.com/netbirdio/netbird/releases/download/v0.84.1/netbird_0.84.1_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "562fd181103e9d62340a7bb1b5cebde57d8823beb310a0b92205d4f2d2f83145"
 
       define_method(:install) do
         bin.install "netbird"
@@ -29,22 +29,22 @@ class Netbird < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/netbirdio/netbird/releases/download/v0.84.0/netbird_0.84.0_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "2d570cd4edba9231bb2d71133d6d8128c19073d189ec319631ca43429b9e614e"
+      url "https://github.com/netbirdio/netbird/releases/download/v0.84.1/netbird_0.84.1_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "f15fa32026307d58e41f8a7905d5f5448f902b3cb9af912f807fcc90aba18ded"
       define_method(:install) do
         bin.install "netbird"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/netbirdio/netbird/releases/download/v0.84.0/netbird_0.84.0_linux_armv6.tar.gz", using: CurlDownloadStrategy
-      sha256 "c31d6496120b42a723e338d2a8444e7d0fc242a18697f1a098e0872812abb0e7"
+      url "https://github.com/netbirdio/netbird/releases/download/v0.84.1/netbird_0.84.1_linux_armv6.tar.gz", using: CurlDownloadStrategy
+      sha256 "ab78146867fd23e191512a3a5324c0c39eb2d3519248edb0571caf2d2078d9a5"
       define_method(:install) do
         bin.install "netbird"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/netbirdio/netbird/releases/download/v0.84.0/netbird_0.84.0_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "8099c6095ff6dfe4468ae23095c65850d5c4ae3c823492e73574984d3553816e"
+      url "https://github.com/netbirdio/netbird/releases/download/v0.84.1/netbird_0.84.1_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "e5d5fd19c1ae05d1028b25759abd607754ea0f55377971f80ab9ac1818998ad8"
       define_method(:install) do
         bin.install "netbird"
       end
