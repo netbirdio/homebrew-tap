@@ -3,15 +3,15 @@
 
 # Netbird's UI Client Cask Formula
 cask "netbird-ui" do
-  version "0.85.1"
+  version "0.85.2"
 
   if Hardware::CPU.intel?
-      url "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird-ui_0.85.1_darwin_amd64_signed.zip"
-      sha256 "6ab958c6b1d3c3c7471e044b83322ed9fd68ffe78d088df42d29173ac879476a"
+      url "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird-ui_0.85.2_darwin_amd64_signed.zip"
+      sha256 "fdcfac2381a9e72b7b23807cd5225fe5cf9a2925fc06ec8f9ebedae1b631aed8"
       app "netbird_ui_darwin", target: "Netbird UI.app"
   else
-      url "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird-ui_0.85.1_darwin_arm64_signed.zip"
-      sha256 "83f022a92a09251a8e943f5d4fffbf68a0b8eec5d30e3d283e7f71c585af6d81"
+      url "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird-ui_0.85.2_darwin_arm64_signed.zip"
+      sha256 "a12740adf3a22d4afa1fcec2f6ff3ac9e38fbe8028d118d4698b5218b12b1b5b"
       app "netbird_ui_darwin", target: "Netbird UI.app"
   end
 
